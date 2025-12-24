@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "player1-bg",
+      "description": "Abstract background for player 1",
+      "imageUrl": "https://images.unsplash.com/photo-1580508244245-c446ca981a6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMHBpbmt8ZW58MHx8fHwxNzY2NDU3ODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract pink"
+    },
+    {
+      "id": "player2-bg",
+      "description": "Abstract background for player 2",
+      "imageUrl": "https://images.unsplash.com/photo-1653299832314-5d3dc1e5a83c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMGJsdWV8ZW58MHx8fHwxNzY2MzQyNDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract blue"
+    }
+  ]
+}
